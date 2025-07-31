@@ -3,7 +3,7 @@
 * Main Directory: `/lustre/isaac24/proj/UTK0032/sniece/DisculaDestructiva_ENA_submission`
 * I have separated each type of submission into its own directory because it can get messy if you have a lot of sample submissions. I've split my directories into one for each type of raw reads (hifi, hi-c, RNAseq) and the annotated genome assembly.
 * ENA Documentation to follow steps: [https://ena-docs.readthedocs.io/en/latest/](https://ena-docs.readthedocs.io/en/latest/)
-<img width="1142" height="670" alt="image" src="https://github.com/user-attachments/assets/cbb28135-e2ed-43ee-a11d-44b87d9112ba" />
+<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/cbb28135-e2ed-43ee-a11d-44b87d9112ba" />
 
 
 ***
